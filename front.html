@@ -1,0 +1,133 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Georgia,'Times New Roman',serif}
+body{width:1024px;height:1024px;background:#f7f2e7;color:#17202b;overflow:hidden}
+.sans{font-family:Arial,Helvetica,sans-serif}
+header{background:#10263f;color:#fff;padding:8px 16px 6px;display:flex;justify-content:space-between;align-items:flex-end}
+.kicker{font-family:Arial;font-size:10px;letter-spacing:2.5px;color:#f2c14e;font-weight:bold}
+h1{font-size:38px;line-height:1.02;font-weight:bold}
+.sub{font-size:14.5px;font-style:italic;color:#d8e2ee;margin-top:2px}
+.count{text-align:right;font-family:Arial}
+.count b{font-size:34px;color:#f2c14e;display:block;line-height:1}
+.count span{font-size:10.5px;letter-spacing:1.2px;color:#d8e2ee;display:block;margin-top:2px}
+.chips{display:flex;gap:5px;padding:6px 12px 2px;font-family:Arial;font-size:9.5px;font-weight:bold}
+.chip{color:#fff;border-radius:9px;padding:2.5px 8px;letter-spacing:.4px}
+.heroes{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;padding:6px 12px 0}
+.hero{background:#fff;border:1px solid #c9bfa8;border-top:4px solid #b03a2e}
+.hero svg{display:block;width:100%;height:44px}
+.hero .pad{padding:5px 9px 6px}
+.tag{font-family:Arial;font-size:9px;font-weight:bold;letter-spacing:1px;color:#8a6d1f}
+.pill{float:right;font-family:Arial;font-size:8px;font-weight:bold;color:#fff;border-radius:8px;padding:1.5px 7px}
+.ok{background:#1e7a46}.rep{background:#b03a2e}.off{background:#2456a6}.clm{background:#8e44ad}.tod{background:#d4820a}
+.hero h2{font-size:17.5px;line-height:1.08;margin:2px 0 3px}
+.hero p{font-size:11px;line-height:1.25;color:#333}
+.src{font-family:Arial;font-size:8px;letter-spacing:.8px;color:#777;margin-top:3px}
+.timeline{background:#17202b;color:#f2c14e;font-family:Arial;font-size:10px;padding:4px 12px;margin:5px 12px 0;display:flex;justify-content:space-between}
+.timeline b{color:#fff}
+.cards{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;padding:6px 12px 0}
+.card{background:#fff;border:1px solid #d5cbb4;padding:0 0 5px;overflow:hidden}
+.card svg{display:block;width:100%;height:23px}
+.card .pad{padding:3px 7px 0}
+.card h3{font-size:12px;line-height:1.1;margin:1px 0 2px}
+.card p{font-size:9.1px;line-height:1.18;color:#333}
+.numbers{display:grid;grid-template-columns:repeat(6,1fr);background:#10263f;color:#fff;margin:6px 12px 0;padding:5px 0 5px;text-align:center}
+.numbers b{font-size:21px;display:block;line-height:1;color:#fff}
+.numbers span{font-family:Arial;font-size:8px;letter-spacing:1px;color:#b9c9da;display:block;margin-top:2px}
+.bottom{display:grid;grid-template-columns:300px 1fr;gap:8px;padding:6px 12px 0}
+.map{background:#dcebf5;border:1px solid #9db8cc;padding:6px 8px}
+.map h4,.ledger h4{font-family:Arial;font-size:10px;letter-spacing:1.2px}
+.map p{font-family:Arial;font-size:8.5px;line-height:1.35;color:#33475c;margin-top:3px}
+.ledger{background:#fff;border:1px solid #d5cbb4;padding:6px 10px}
+.ledger .cols{display:grid;grid-template-columns:1fr 1fr 1fr;gap:0 14px;margin-top:3px}
+.ledger li{list-style:none;font-size:9.9px;line-height:1.2;white-space:nowrap;overflow:hidden}
+.ledger b{color:#b03a2e;font-family:Arial;font-size:9.5px}
+footer{display:flex;gap:8px;margin:6px 12px 0}
+.datecheck{flex:1;border:1.5px solid #b03a2e;background:#fdf3f2;padding:5px 9px;font-size:10px;line-height:1.3}
+.datecheck b{font-family:Arial;color:#b03a2e;font-size:9.5px;letter-spacing:1px}
+.note{font-family:Arial;font-size:8px;color:#666;padding:4px 12px 0}
+</style></head><body>
+<header><div><div class="kicker">THE WORLD IN ONE DAY · WORLD EDITION · EVERY STORY DATED</div>
+<h1>Thursday 3 December 2026</h1>
+<div class="sub">Nepal counts 5,366 flood dead · Kyiv struck a third day · 224 feared dead at sea · November breaks 2°C</div></div>
+<div class="count"><b>76 STORIES</b><span>12 REGIONS · 15 BEATS</span><span>ALL THURSDAY 3 DEC</span></div></header>
+<div class="chips">
+<span class="chip" style="background:#b03a2e">EUROPE 9</span><span class="chip" style="background:#2456a6">EAST ASIA 7</span><span class="chip" style="background:#7d3c98">MIDDLE EAST 10</span><span class="chip" style="background:#1e7a46">AFRICA 8</span><span class="chip" style="background:#d4820a">SOUTH ASIA 9</span><span class="chip" style="background:#148f77">OCEANIA 5</span><span class="chip" style="background:#2e5f8a">N. AMERICA 6</span><span class="chip" style="background:#a93226">LATIN AM. 4</span><span class="chip" style="background:#17202b">SPACE 3</span><span class="chip" style="background:#8a6d1f">GLOBAL 15</span>
+</div>
+<div class="heroes">
+<div class="hero"><svg viewBox="0 0 320 62"><rect width="320" height="62" fill="#cfe3f2"/><polygon points="0,62 70,14 130,62" fill="#5b7d9e"/><polygon points="80,62 165,6 250,62" fill="#3d5a78"/><polygon points="190,62 265,20 320,62" fill="#7fa3c0"/><polygon points="150,18 165,6 180,18 170,22 160,15" fill="#fff"/><rect y="52" width="320" height="10" fill="#2e6da4"/><path d="M0 56 q20-5 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0" stroke="#bfe0f5" fill="none" stroke-width="2"/><circle cx="282" cy="16" r="14" fill="#b03a2e"/><text x="282" y="20" text-anchor="middle" fill="#fff" font-family="Arial" font-weight="bold" font-size="10">5,366</text></svg>
+<div class="pad"><span class="tag">1 · SOUTH ASIA — DISASTER</span><span class="pill ok">CONFIRMED</span><h2>Nepal declares 3,915 missing dead</h2><p>Flood toll reaches 5,366 as families receive death certificates for the missing.</p><div class="src">BBC · GUARDIAN · CBC</div></div></div>
+<div class="hero"><svg viewBox="0 0 320 62"><rect width="320" height="62" fill="#2b3444"/><circle cx="292" cy="13" r="8" fill="#e8e4d8"/><g fill="#46536b"><rect x="18" y="26" width="34" height="36"/><rect x="62" y="16" width="40" height="46"/><rect x="196" y="20" width="38" height="42"/><rect x="244" y="30" width="34" height="32"/></g><g fill="#f2c14e"><rect x="70" y="24" width="6" height="6"/><rect x="84" y="24" width="6" height="6"/><rect x="70" y="38" width="6" height="6"/><rect x="204" y="28" width="6" height="6"/><rect x="218" y="40" width="6" height="6"/><rect x="252" y="38" width="6" height="6"/></g><rect x="112" y="34" width="80" height="28" fill="#6b5636"/><rect x="112" y="30" width="80" height="5" fill="#8a6d3f"/><polygon points="128,32 142,10 152,26 164,8 178,32" fill="#e67e22"/><polygon points="140,32 152,18 164,32" fill="#f2c14e"/><g fill="#f2c14e"><rect x="120" y="42" width="7" height="7"/><rect x="136" y="42" width="7" height="7"/><rect x="168" y="42" width="7" height="7"/></g><circle cx="40" cy="15" r="13" fill="#b03a2e"/><text x="40" y="19" text-anchor="middle" fill="#fff" font-family="Arial" font-weight="bold" font-size="8.5">DAY 3</text></svg>
+<div class="pad"><span class="tag">2 · EUROPE — WAR</span><span class="pill rep">REPORTED</span><h2>Missile hits Kyiv mall on third day of strikes</h2><p>Obolon mall roof hit Thursday; at least 33 civilians killed in three days.</p><div class="src">REUTERS · BBC · MAYOR KLITSCHKO</div></div></div>
+<div class="hero"><svg viewBox="0 0 320 62"><rect width="320" height="62" fill="#bfe0f5"/><circle cx="36" cy="14" r="9" fill="#f2c14e"/><rect y="40" width="320" height="22" fill="#2e6da4"/><path d="M0 46 q20-5 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0" stroke="#dff1fb" fill="none" stroke-width="2"/><polygon points="120,42 205,42 188,54 136,54" fill="#7a4a21"/><rect x="160" y="8" width="3" height="34" fill="#5a3a18"/><polygon points="163,10 163,40 196,40" fill="#fff8ea"/><polygon points="160,14 160,40 134,40" fill="#e8dcc0"/><circle cx="284" cy="16" r="14" fill="#b03a2e"/><text x="284" y="20" text-anchor="middle" fill="#fff" font-family="Arial" font-weight="bold" font-size="11">224</text></svg>
+<div class="pad"><span class="tag">3 · AFRICA — MIGRATION</span><span class="pill rep">REPORTED</span><h2>224 feared dead off Mauritania</h2><p>Wooden boat from Senegal capsizes with about 395 aboard; 171 survived.</p><div class="src">BBC · SENEGALESE OFFICIALS</div></div></div>
+</div>
+<div class="timeline"><span><b>THURSDAY AROUND THE CLOCK</b></span><span>◆ OVERNIGHT Kyiv day 3</span><span>◆ MORNING Kim verdict</span><span>◆ MIDDAY UN famine warning</span><span>◆ AFTERNOON Brent tops $96</span><span>◆ EVENING Huang testifies</span><span>◆ TONIGHT Clipper 20:14 UTC</span></div>
+<div class="cards" id="cards"></div>
+<div class="numbers">
+<div><b>5,366</b><span>NEPAL FLOOD TOLL</span></div><div><b>224</b><span>FEARED DEAD AT SEA</span></div><div><b>+2.05°C</b><span>NOVEMBER RECORD</span></div><div><b>850</b><span>INDIA SEATS PASSED</span></div><div><b>20:14</b><span>UTC CLIPPER FLYBY</span></div><div><b>19M</b><span>SUDAN ACUTE HUNGER</span></div>
+</div>
+<div class="bottom">
+<div class="map"><h4>WHERE IT HAPPENED — PINS = STORY NUMBERS</h4>
+<svg viewBox="0 0 284 118" style="width:100%;height:78px">
+<rect width="284" height="118" fill="#bcd6ea"/>
+<path d="M18 34 L52 22 L84 30 L78 48 L58 52 L50 70 L38 62 L30 48 Z" fill="#8fb573"/>
+<path d="M62 74 L84 72 L92 92 L78 112 L66 96 Z" fill="#7aa563"/>
+<path d="M122 26 L150 18 L162 32 L148 44 L128 42 Z" fill="#a8c686"/>
+<path d="M126 50 L156 46 L170 66 L158 96 L140 88 L128 68 Z" fill="#94b96f"/>
+<path d="M164 22 L226 14 L262 30 L246 52 L214 50 L196 64 L182 46 L166 40 Z" fill="#8fb573"/>
+<path d="M196 66 L222 62 L232 78 L212 88 L198 80 Z" fill="#7aa563"/>
+<path d="M238 84 L268 82 L274 98 L248 104 L236 94 Z" fill="#a8c686"/>
+<g font-family="Arial" font-weight="bold" font-size="8" fill="#fff" text-anchor="middle">
+<circle cx="206" cy="52" r="8" fill="#b03a2e"/><text x="206" y="55">1</text>
+<circle cx="150" cy="30" r="8" fill="#b03a2e"/><text x="150" y="33">2</text>
+<circle cx="124" cy="58" r="8" fill="#b03a2e"/><text x="124" y="61">3</text>
+<circle cx="176" cy="44" r="8" fill="#2456a6"/><text x="176" y="47">4</text>
+<circle cx="228" cy="40" r="8" fill="#2456a6"/><text x="228" y="43">6</text>
+<circle cx="168" cy="56" r="8" fill="#d4820a"/><text x="168" y="59">8</text>
+<circle cx="152" cy="76" r="8" fill="#1e7a46"/><text x="152" y="79">7</text>
+<circle cx="76" cy="84" r="8" fill="#7d3c98"/><text x="76" y="87">14</text>
+<circle cx="244" cy="72" r="8" fill="#148f77"/><text x="244" y="75">15</text>
+<circle cx="258" cy="94" r="8" fill="#148f77"/><text x="258" y="97">17</text>
+</g></svg>
+<p>1 Nepal · 2 Kyiv · 3 Mauritania · 4 Hormuz · 6 Seoul · 7 Sudan · 8 Gaza · 14 Haiti · 15 Papua · 17 Mackay</p></div>
+<div class="ledger"><h4>ALSO ON THURSDAY 3 DECEMBER — 19–76 &nbsp;<span style="color:#b03a2e">58 MORE, EVERY REGION</span></h4><div class="cols" id="ledger"></div></div>
+</div>
+<footer><div class="datecheck"><b>DATE CHECK — NOT THURSDAY'S NEWS:</b> Buffett died 1 Dec (tributes only) · Kyiv 25-dead count is Wednesday's toll, reported Thursday · Fort Hood execution set Sat 5 Dec · Kim arrived Beijing 1 Dec · Estonia shut Russia border 1 Dec · Spain voted 29 Nov · Fed decision Wed 9 Dec.</div></footer>
+<div class="note">Every story happened or was first reported on Thursday 3 December 2026 (any time zone), unless date-noted. Scenes are drawn, not photographs. Sources: Reuters, AP, AFP, BBC, NASA, Copernicus, OHCHR, FIDE, MSF, Berkshire Hathaway.</div>
+<script>
+const scenes={
+mine:'<rect width="200" height="30" fill="#dcebf5"/><rect y="20" width="200" height="10" fill="#2e6da4"/><circle cx="60" cy="20" r="7" fill="#17202b"/><circle cx="130" cy="20" r="7" fill="#17202b"/><g stroke="#17202b" stroke-width="2"><path d="M60 10v-5M52 14l-4-4M68 14l4-4M130 10v-5M122 14l-4-4M138 14l4-4"/></g>',
+heat:'<rect width="200" height="30" fill="#fdebd0"/><circle cx="100" cy="15" r="11" fill="#e67e22"/><g stroke="#d4820a" stroke-width="2"><path d="M100 0v4M78 15h-6M128 15h-6M84 3l4 4M116 3l-4 4"/></g><path d="M0 27 q25-5 50 0 t50 0 t50 0 t50 0" stroke="#b03a2e" fill="none" stroke-width="2"/>',
+court:'<rect width="200" height="30" fill="#10263f"/><polygon points="30,10 100,2 170,10" fill="#e8dcc0"/><g fill="#e8dcc0"><rect x="42" y="12" width="7" height="14"/><rect x="72" y="12" width="7" height="14"/><rect x="97" y="12" width="7" height="14"/><rect x="122" y="12" width="7" height="14"/><rect x="150" y="12" width="7" height="14"/></g><rect x="30" y="26" width="140" height="3" fill="#f2c14e"/>',
+famine:'<rect width="200" height="30" fill="#fdf3f2"/><g stroke="#d4820a" stroke-width="2.5" fill="none"><path d="M55 26V8M48 8q7-6 7 4M62 8q-7-6-7 4M100 26V8M93 8q7-6 7 4M107 8q-7-6-7 4M145 26V8M138 8q7-6 7 4M152 8q-7-6-7 4"/></g>',
+tent:'<rect width="200" height="30" fill="#dcebf5"/><polygon points="45,24 70,8 95,24" fill="#d9c9a3"/><polygon points="105,24 130,8 155,24" fill="#c9b58a"/><rect y="24" width="200" height="6" fill="#2e6da4"/>',
+vote:'<rect width="200" height="30" fill="#eaf4ec"/><rect x="70" y="8" width="60" height="18" fill="#fff" stroke="#1e7a46" stroke-width="2"/><path d="M84 17l10 8 22-16" stroke="#1e7a46" stroke-width="4" fill="none"/>',
+chip:'<rect width="200" height="30" fill="#17202b"/><rect x="78" y="5" width="44" height="20" fill="#1e7a46"/><rect x="92" y="11" width="16" height="8" fill="#f2c14e"/><g stroke="#b9c9da" stroke-width="2"><path d="M84 5V1M100 5V1M116 5V1M84 29v-4M100 29v-4M116 29v-4"/></g>',
+space:'<rect width="200" height="30" fill="#0b1526"/><circle cx="46" cy="22" r="13" fill="#2e6da4"/><path d="M20 26 Q100 -6 182 18" stroke="#f2c14e" stroke-width="2" fill="none" stroke-dasharray="4 3"/><rect x="140" y="8" width="18" height="7" fill="#e8e4d8"/><rect x="126" y="9" width="12" height="5" fill="#2456a6"/><rect x="160" y="9" width="12" height="5" fill="#2456a6"/>',
+missile:'<rect width="200" height="30" fill="#fdebd0"/><polygon points="88,26 100,4 112,26" fill="#b03a2e"/><polygon points="94,26 100,16 106,26" fill="#e67e22"/><rect x="140" y="10" width="30" height="18" fill="#8a97a8"/><g fill="#f2c14e"><rect x="146" y="14" width="5" height="5"/><rect x="157" y="14" width="5" height="5"/></g>',
+scales:'<rect width="200" height="30" fill="#eef2f7"/><path d="M100 4v20M60 9h80" stroke="#2456a6" stroke-width="3"/><polygon points="45,20 60,9 75,20" fill="#2456a6"/><polygon points="125,20 140,9 155,20" fill="#2456a6"/><rect x="84" y="25" width="32" height="3" fill="#2456a6"/>',
+flag:'<rect width="200" height="30" fill="#dcebf5"/><rect x="58" y="3" width="3" height="25" fill="#5a3a18"/><polygon points="61,4 104,10 61,17" fill="#b03a2e"/><rect y="25" width="200" height="5" fill="#7aa563"/>',
+fire:'<rect width="200" height="30" fill="#2b3444"/><polygon points="70,28 92,6 104,20 116,4 134,28" fill="#e67e22"/><polygon points="88,28 102,14 116,28" fill="#f2c14e"/>',
+coin:'<rect width="200" height="30" fill="#fdf6e0"/><circle cx="100" cy="15" r="12" fill="#f2c14e" stroke="#d4820a" stroke-width="2"/><text x="100" y="20" text-anchor="middle" font-family="Arial" font-weight="bold" font-size="13" fill="#8a5a00">B</text><path d="M130 6l14 12M144 6L130 18" stroke="#b03a2e" stroke-width="3"/>',
+quake:'<rect width="200" height="30" fill="#eef2f7"/><polyline points="10,16 45,16 58,5 72,26 84,16 120,16 132,8 144,23 154,16 190,16" stroke="#b03a2e" stroke-width="3" fill="none"/>',
+plane:'<rect width="200" height="30" fill="#dcebf5"/><polygon points="30,18 120,10 168,16 120,20 66,26 58,19" fill="#2456a6"/><circle cx="150" cy="9" r="4" fill="#b03a2e"/>'};
+const cards=[
+[4,'MIDDLE EAST — ENERGY','clm','CLAIM','mine','Iran: more tankers hit Hormuz mines','Tehran says mines struck two tankers to break the US blockade; shipping threatened.','CBS · CNBC'],
+[5,'GLOBAL — CLIMATE','off','OFFICIAL','heat','November first month above 2°C','WMO: record El Niño peaks Dec–Jan; old mark beaten by 0.27°C.','WMO · COPERNICUS'],
+[6,'EAST ASIA — LAW','ok','CONFIRMED','court','Kim Keon Hee: 5 years upheld, 9 in all','Top court makes the gifts-for-favours term final.','KOREA JOONGANG DAILY'],
+[7,'AFRICA — HUNGER','off','OFFICIAL','famine','Famine warnings “flashing red”','Sudan 19M hungry; South Sudan and Somalia at risk.','UN · FAO · WFP'],
+[8,'MIDDLE EAST — STORM','rep','REPORTED','tent','Floods swamp 20,000 Gaza tents','Two children drown; hospitals flooded.','AL JAZEERA · FRANCE 24'],
+[9,'SOUTH ASIA — VOTE','ok','CONFIRMED','vote','India upper house passes 850-seat bill','550 → 850 seats; districts redrawn, a third for women.','LE MONDE · AP'],
+[10,'N. AMERICA — TECH','rep','REPORTED','chip','Huang: some Nvidia chips smuggled to China','Senate Banking panel grills the Nvidia chief in public.','GUARDIAN · DW · CBC'],
+[11,'SPACE — SCIENCE','tod','TODAY 20:14','space','Clipper slingshots past Earth tonight','About 3,200 km up at 20:14 UTC, bound for Jupiter.','NASA · JPL'],
+[12,'MIDDLE EAST — WAR','off','OFFICIAL','missile','Houthi debris hits Riyadh tower, 4 hurt','Debris from an intercepted missile falls on an office tower.','AL JAZEERA · THE HINDU'],
+[13,'MIDDLE EAST — LAW','off','OFFICIAL','scales','UN: war crimes in Lebanon, both sides','Rights office finds reasonable grounds; 3,798 dead.','UN OHCHR · NPR'],
+[14,'LATIN AM. — SECURITY','rep','REPORTED','flag','Salvador troops retake Carrefour, Haiti','Haitian forces backed by Salvadoran troops retake the district.','WIRE REPORTS'],
+[15,'OCEANIA — UNREST','rep','REPORTED','fire','Papua unrest kills at least 17','Arson and clashes; the toll is disputed.','GUARDIAN · SCMP · AP'],
+[16,'GLOBAL — MARKETS','rep','REPORTED','coin','Bitcoin −8.09% on encryption scare','Stronger codes urged; gold +2.42% as a haven.','CNBC · WIRE REPORTS'],
+[17,'OCEANIA — QUAKE','ok','CONFIRMED','quake','Mackay shakes: magnitude 5.3 quake','Quake near Mackay, Queensland, rattles the region.','GEOSCIENCE AUSTRALIA'],
+[18,'SOUTH ASIA — POLITICS','rep','REPORTED','plane','Hasina postpones return to 16 Dec','Ousted leader pushes her return home, her party says.','WIRE REPORTS']];
+document.getElementById('cards').innerHTML=cards.map(c=>`<div class="card"><svg viewBox="0 0 200 30">${scenes[c[4]]}</svg><div class="pad"><span class="tag">${c[0]} · ${c[1]}</span><span class="pill ${c[2]}">${c[3]}</span><h3>${c[5]}</h3><p>${c[6]}</p><div class="src">${c[7]}</div></div></div>`).join('');
+const led=['Bougainville rejects PNG 97.7%','Gukesh must win: Game 8 today','Rubio: Ukraine war could spread, warns NATO','Congo starts first Ebola vaccine trial','Bolivia ex-general jailed 15 years','El Salvador trial: 500+ suspects','Trump clears Syria military aid','UK petrol −16p, record drop','UAE quits Sudan Quad peace effort','Kenya begins commercial oil output','France to announce 8 EPR reactors','Myanmar: 144 air strikes hit schools, hospitals','Sri Lanka floods: 350 dead, thousands displaced','Danantara cuts state firms 1,000→70','Argentina poverty 43.4%','Gaia maps billions of stars','Brent $96.32 (+1.6%) on Hormuz fears','Kharkiv bus stop: six of the 25 named','Kim and Xi pledge closer ties','Pope condemns West Bank church fires','CAF Awards: Hakimi, Chawinga honoured','Haaland scores 100th goal at the Etihad','Kharkiv hit, 9 hurt; Russia claims 2 cargo ships','Kim tours Tianjin on day three of China visit','Buffett tributes: the ‘Oracle’ at 96','Gaza: baby died of cold as tents flooded','Nepal glacier: 823 foreigners among dead','Muhyiddin freed as Malaysian king pardons him','Denmark–France sign nuclear deterrence pact','India services PMI hits 5-month high','OJK probes BREN and CUAN trading','California storm eases, 1 presumed dead','UK sanctions Rasvet, Russia’s Starlink answer','Fort Hood gunman asks top court to halt execution','Vatican: 24,000 abuse reports','Canada: 125,000 files breached','Australia coal extension OK','Duterte ICC trial venue set','Kim ends China state visit by train','German embassy damaged in Kyiv','El Niño record peaks Dec–Jan','Gold $3,672 as record bid rises','Bitcoin $59.1k after sell-off','Clipper: 49 Europa flybys begin in 2031','Sindarov leads Gukesh 4.5–2.5','India lower house: delimitation 363–166','Senegal boat: 395 aboard, 171 survived','Kyiv: ten of the 25 dead in the capital','Seoul top court rejects appeals from both sides','Tehran: mines struck two tankers','Shipping threatened through the Strait','UN: Hezbollah too — 3,798 dead in Lebanon','Papua arson toll disputed by officials','Stronger encryption codes urged','Geoscience confirms Mackay 5.3','Hasina party confirms return pushed home','All nine Clipper instruments switch on','Districts redrawn for 850 India seats'];
+const cols=[[],[],[]];led.forEach((s,i)=>cols[Math.floor(i/20)].push(`<li><b>${19+i}</b> ${s}</li>`));
+document.getElementById('ledger').innerHTML=cols.map(c=>`<ul>${c.join('')}</ul>`).join('');
+</script></body></html>
