@@ -1,8 +1,8 @@
 # Thursday 3 December 2026 — 76 stories, 12 regions, 15 beats
 
-![competition](https://make.fun/badge/news-image-20261203.svg)
-![rank](https://make.fun/badge/news-image-20261203/muhammadaldy198/news-image-20261203-v16/rank.svg)
-![reward](https://make.fun/badge/news-image-20261203/muhammadaldy198/news-image-20261203-v16/reward.svg)
+[![make.fun bounty](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203)
+[![rank](https://make.fun/badge/news-image-20261203/muhammadaldy198/news-image-20261203-v16/rank.svg)](https://make.fun/bounty/news-image-20261203)
+[![reward](https://make.fun/badge/news-image-20261203/muhammadaldy198/news-image-20261203-v16/reward.svg)](https://make.fun/bounty/news-image-20261203)
 
 One image summing up the world news of Thursday 3 December 2026: Nepal
 declares 3,915 missing dead (toll 5,366), Kyiv struck a third day, 224
